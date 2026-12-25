@@ -1,5 +1,5 @@
 #strings are immutable
-a = "shiva !!!!!!!!!! shiva"
+a = "shiva !!!!!!!!!! shiva!!!!!"
 print(len(a))
 print(a.upper())
 print(a.lower())

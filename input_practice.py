@@ -1,0 +1,6 @@
+name = input("my name is shiva:")
+age = int (input ("enter your age:"))
+weight = float(input("enter your weight:"))
+print ("Name", name )
+print (" Next year age:", age + 1 )
+print ("weight", weight )
